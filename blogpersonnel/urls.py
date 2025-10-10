@@ -11,7 +11,7 @@ urlpatterns = [
     path('adminPro/', admin.site.urls),
     re_path(r'^$',home),
     path('api/', include("apps.api.urls")),
-    path('api/', include("apps.account.urls")),
+    path('api/account', include("apps.account.urls")),
     path('api-auth/', include('rest_framework.urls', namespace='rest_framework')),    
     
     # re_path("^(?!media)(?!admin)(?!api)(?!static).*$", TemplateView.as_view(template_name='account/index.html')),

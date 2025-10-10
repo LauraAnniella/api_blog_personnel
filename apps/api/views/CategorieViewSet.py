@@ -6,8 +6,7 @@ from rest_framework import viewsets
 
 
 class CategorieViewSet(viewsets.ModelViewSet):
-
-    queryset = Categorie.objects.all().order_by('-id')
+    queryset = Categorie.objects.all()
     serializer_class = CategorieSerializer
     authentication_classes = [SessionAuthentication]
     permission_classes = [IsAuthenticated]
